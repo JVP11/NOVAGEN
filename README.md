@@ -1,3 +1,7 @@
+![NOVAGEN — SAFEINK](portfolio-media/jvp-header.svg)
+
+> Interdisciplinary team project; food freshness assessment concept, not a validated diagnostic.
+
 # NOVAGEN
 
 ## Docker deploy (Render Web Service)
@@ -18,7 +22,7 @@ Render will build the image, then run a static server that listens on
 ### Local Docker test
 
 ```bash
-cd /home/jonathan/novagen
+cd NOVAGEN
 docker build -t novagen-safeink .
 docker run --rm -p 10000:10000 -e PORT=10000 novagen-safeink
 ```
